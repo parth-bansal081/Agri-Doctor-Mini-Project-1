@@ -122,7 +122,7 @@ Because this model was **hand-coded and trained entirely from scratch without pr
 
 ```bash
 # 1. Clone the repository
-git clone [https://github.com/parth-bansal081/Agri-Doctor-Mini-Project-1.git](https://github.com/parth-bansal081/Agri-Doctor-Mini-Project-1.git)
+git clone [https://github.com/parth-bansal081/Agri-Doctor-Mini-Project-1.git]
 cd Agri-Doctor-Mini-Project-1
 
 # 2. Install dependencies
